@@ -99,6 +99,10 @@ article + article { margin-top: clamp(72px, 10vw, 128px); padding-top: clamp(40p
 .doc li::marker { color: var(--accent); }
 .doc strong { font-weight: 650; }
 .doc .note { margin: 20px 0; padding: 16px 20px; border: 1px solid var(--rule); border-left: 4px solid var(--accent); border-radius: 12px; background: var(--surface); }
+.notice { margin: 18px 0 0; padding: 16px 20px; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); }
+.history { max-width: var(--measure); margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--rule); }
+.history summary { color: var(--accent); font-weight: 650; cursor: pointer; }
+.history summary span { display: block; }
 .doc .thanks { margin-top: 40px; color: var(--ink-2); }
 
 .foot { border-top: 1px solid var(--rule); padding-block: 28px 36px; font-size: var(--t-14); color: var(--ink-2); }
@@ -118,11 +122,15 @@ article + article { margin-top: clamp(72px, 10vw, 128px); padding-top: clamp(40p
   <div class="wrap">
     <div class="nav">
       <a class="wordmark" href="https://theverbi.com/">Verbi</a>
+      <nav class="lang" aria-label="Language / Dil">
+        <a href="#en" hreflang="en" lang="en">English</a>
+        <a href="#tr" hreflang="tr" lang="tr">Türkçe</a>
+      </nav>
     </div>
     <div class="intro">
       <p class="kicker">Verbi</p>
       <h1>Terms of Service</h1>
-      <p class="lede">The terms for using the Verbi apps for iPhone, iPad and Android.</p>
+      <p class="lede">The terms for using Verbi on iPhone, iPad and Android. <a href="#tr" lang="tr">Türkçe kullanım koşulları</a></p>
     </div>
   </div>
 </header>
@@ -130,7 +138,8 @@ article + article { margin-top: clamp(72px, 10vw, 128px); padding-top: clamp(40p
 <article id="en" lang="en" aria-labelledby="en-title">
   <header class="doc-head">
     <h2 id="en-title">Terms of Service</h2>
-    <p class="dates">Last Updated: November 29, 2026</p>
+    <p class="dates">Last Updated: December 18, 2026</p>
+    <p class="notice"><strong>Existing users keep their current terms.</strong> This update applies only to people who start using Verbi after publication. <a href="#previous-terms">Read the previous version of November 29, 2026</a>.</p>
   </header>
   <nav class="toc" aria-label="Contents">
     <p class="toc-title">Contents</p>
@@ -151,7 +160,8 @@ article + article { margin-top: clamp(72px, 10vw, 128px); padding-top: clamp(40p
     </ol>
   </nav>
   <div class="doc">
-<p>By using the Verbi application ("App"), you agree to the following terms of service. Please read these terms carefully.</p>
+<p>These terms cover the Verbi application ("App") operated by Mustafa Onur Ilgaz, Türkiye. Your purchase terms and the consumer rights that apply where you live also protect you.</p>
+<p class="note"><strong>What changed?</strong> We explain <a href="#original-plans">which plan you have</a>, <a href="#fair-use">how we protect the service</a>, <a href="#unusual-use">when we review unusual activity</a> and <a href="#review">how to appeal a restriction</a>. This update does not change your price or add daily quotas. See <a href="#s11">when changes apply</a>.</p>
 <h3 id="s1">1. Service Description</h3>
 <p>Verbi is an iOS and Android application that provides voice recording, transcription, and AI-powered summary generation services. The App includes the following features:</p>
 <ul>
@@ -161,6 +171,380 @@ article + article { margin-top: clamp(72px, 10vw, 128px); padding-top: clamp(40p
   <li>Recording history management</li>
 </ul>
 <h3 id="s2">2. Account and Subscription</h3>
+<h4>2.1 Free Tier</h4>
+<ul>
+  <li>A monthly allowance of free recording and transcription minutes, shown in the app; unused minutes do not roll over</li>
+  <li>15-day recording history</li>
+  <li>Basic transcription features</li>
+</ul>
+<h4>2.2 Pro and MAX Subscriptions</h4>
+<ul>
+  <li>Transcription hours as described in <a href="#plan-hours">2.5</a>. Original subscriptions without an hour limit are covered by <a href="#original-plans">2.12</a>.</li>
+  <li>Recording history is not deleted automatically</li>
+  <li>Automatic AI summary generation</li>
+  <li>Speaker detection, translation, AI chat, export and, where available, study packs (flashcards and quizzes)</li>
+  <li>Priority support</li>
+</ul>
+<h4 id="renewal">2.3 Payment and Renewal</h4>
+<p>You buy subscriptions and extra hours through the Apple App Store or Google Play. Before you confirm, check the plan, price, billing period, any introductory price and the renewal price. Your store handles payment and shows the next billing date. Subscriptions renew automatically until you turn off renewal or the subscription ends.</p>
+<h4 id="cancellation">2.4 Cancellation and Refunds</h4>
+<p>You can turn off renewal at any time in your <a href="https://support.apple.com/en-us/118428">Apple subscriptions</a> or <a href="https://support.google.com/googleplay/answer/7018481?hl=en">Google Play subscriptions</a>. To avoid the next charge, cancel at least 24 hours before renewal and check the deadline and confirmation in your store. Deleting the App does not cancel a subscription.</p>
+<p>Turning off renewal keeps your plan active until the paid period ends. A store refund or revocation can end it sooner. The rules in <a href="#s7">section 7</a> still apply during that period. For refunds, see <a href="#refunds">2.10</a>.</p>
+<h4 id="plan-hours">2.5 Plans and Hours</h4>
+<p>The following allowances apply to hour-based plans. The billing period and the period for using your hours can differ.</p>
+<ul>
+  <li>Pro weekly: 5 hours per week</li>
+  <li>Pro monthly and Pro yearly: 20 hours per month</li>
+  <li>MAX weekly: 10 hours per week</li>
+  <li>MAX monthly and MAX yearly: 40 hours per month</li>
+</ul>
+<p>The App shows the hours of the plan you choose before you buy. If a future offer includes a daily limit, we will show you which actions count, the limit, when it resets and what happens when you reach it before you agree. A new offer does not change an existing purchase.</p>
+<p>Hours are transcription time. Our server measures the length of the audio sent for transcription: recordings, imported or shared files, and audio from YouTube links. Live preview, summaries, chat, and translation do not use hours. If a transcription fails, the hours it would have used are returned. Your remaining hours and the end of your current period are shown in the app.</p>
+<h4>2.6 When Plan Hours Reset on Hour-Based Plans</h4>
+<ul>
+  <li>Weekly plans: your plan hours reset every subscription week</li>
+  <li>Monthly plans: your plan hours reset every subscription month</li>
+  <li>Yearly plans are billed once a year, but their plan hours reset every month, counted from the day you bought the plan</li>
+  <li>Unused plan hours do not roll over to the next period</li>
+</ul>
+<h4>2.7 Extra Hours</h4>
+<ul>
+  <li>Extra hours are one-time purchases of 5 or 15 hours. They are not a subscription and do not renew</li>
+  <li>They are sold to active Pro and MAX subscribers (not on the original plans without an hour limit, see 2.12)</li>
+  <li>Extra hours do not expire</li>
+  <li>They are used only after the plan hours of your current period are used up</li>
+  <li>They stay usable after your subscription ends, including on the free plan once your free minutes are used up</li>
+  <li>Extra hours belong to the store account that bought them and cannot be transferred to another person</li>
+</ul>
+<h4>2.8 When Your Hours Run Out</h4>
+<p>Running out of plan hours does not stop local recording or delete existing recordings. If a transcription needs more hours than you have left, it waits. You can add extra hours, switch to MAX, or wait until your next period starts. When hours run low, the app may offer to transcribe only the part of the recording that your remaining hours cover. The free plan keeps its own free minutes and is not affected by this section.</p>
+<h4>2.9 Restoring Purchases and New Devices</h4>
+<p>If you restore your purchases on a new device while your subscription is active, your remaining extra hours move with it to your new app user ID, and may take a few minutes to appear. Plan hours already used in the current period stay with the period they were used in and are not moved.</p>
+<h4 id="refunds">2.10 Refunds</h4>
+<p>For a refund, follow the instructions for <a href="https://support.apple.com/en-us/118223">Apple</a> or <a href="https://support.google.com/googleplay/answer/2479637?hl=en">Google Play</a>. You can also <a href="#s12">contact us</a> about a charge or lost access. Turning off renewal does not automatically refund unused time. Your rights under applicable law, including any right to a refund or price reduction, remain in place.</p>
+<p>If a store refunds an extra-hours purchase, the refunded hours are removed from your balance. If you used some of those hours, your balance can fall to zero but never below it.</p>
+<h4>2.11 Deleting Your Data</h4>
+<p>If you ask us to delete your data (see our Privacy Policy), we also delete the usage counter and any extra-hours balance we hold for you. Deleted hours cannot be restored or credited again. Deleting the app alone does not delete this data, and your purchases remain with Apple or Google.</p>
+<h4 id="original-plans">2.12 Original Subscriptions Without an Hour Limit</h4>
+<p>If you subscribed to Verbi Pro weekly, monthly or yearly before we introduced hour-based plans, you keep your price and use without an hour limit for as long as that subscription stays active. This also covers an original plan sold without an hour limit while both types were available. We use the store purchase record and the offer you accepted to identify your plan. The price or purchase date alone cannot settle which plan you bought.</p>
+<p>We honor the unlimited features included in your purchase, including unlimited summaries where offered. This update places no daily cap on the hours or number of uses of those features. The same <a href="#fair-use">service protections</a> apply to everyone.</p>
+<p>Renewing the same plan or restoring an active purchase keeps those terms. Turning off renewal does not end them early. If the store confirms that the subscription has ended, the free plan applies unless you have another active entitlement. A later, new purchase follows the offer you accept then. A store-recognized continuation of the same subscription during a payment grace period is not a new purchase.</p>
+<p>If we offer you a move to an hour-based plan, we will explain the price, hours, reset schedule, effective date and any benefits you would give up before you decide. We will switch you only if you expressly choose the change. Declining, continuing to use the App or renewing the same subscription does not switch your plan.</p>
+<h4>2.13 Time-Limited and Returning-Subscriber Discounts</h4>
+<p>The App may show a lower price on a Pro or MAX subscription in two cases: a time-limited offer, which lasts 15 minutes from when it first appears, and a discount of about 20% for former subscribers (the exact percentage is shown in the App before you subscribe). Both apply to the first period only (the first week of a weekly plan or the first month of a monthly plan) and only to weekly and monthly plans of Pro or MAX; yearly plans are not included. The time-limited offer is shown once per device, and can be used once per Apple ID or Google account, only by someone who has never had a paid subscription; the former-subscriber discount can be used once. For each offer, one use applies to Pro and MAX together. After the first period, the subscription renews automatically at the regular price shown before you subscribe, until you cancel. The Apple App Store or Google Play charges you, in your local currency, with any taxes that apply in your country. Whether an offer is available to you, and for how long, is as shown in the App; offers may change or be withdrawn. You cancel as described in 2.3 and 2.4, in your App Store or Google Play subscription settings, at least 24 hours before the end of the current period.</p>
+<h3 id="s3">3. User Responsibilities</h3>
+<h4>3.1 Legal Use</h4>
+<p>By using the App, you agree to:</p>
+<ul>
+  <li>Comply with all local laws and regulations</li>
+  <li>Not make secret recordings without consent of others</li>
+  <li>Not violate copyright, privacy, or other legal rights</li>
+  <li>Not use the App for illegal or unauthorized purposes</li>
+</ul>
+<p class="note"><strong>Important Notice:</strong> In many countries and regions, recording others without their consent is illegal. Check your local laws and obtain necessary permissions before recording.</p>
+<h4 id="prohibited">3.2 Prohibited Uses</h4>
+<p>You may use Verbi for your own studies, work or personal projects. You may share your own recordings and results when you have the right to do so. The following rules apply to every plan, including original subscriptions.</p>
+<ul>
+  <li>Do not resell access, pool a subscription across unrelated users, rent out credentials or run a transcription service for others through the App. This does not prevent sharing that your store plan expressly permits.</li>
+  <li>Do not access our servers through unauthorized clients or direct calls. Do not use bots or scripts to automate submissions outside the features we provide or authorize.</li>
+  <li>Do not bypass authentication, security checks or applicable plan limits. Examples include replaying requests to claim benefits twice, falsifying purchase information or cycling through installations to evade a restriction.</li>
+  <li>Do not deliberately overload the service, disrupt access for others, gain unauthorized access, distribute spam or malware, or use the App to cause harm.</li>
+  <li>Do not reverse engineer, decompile or extract the App’s source code except where the law permits you to do so.</li>
+</ul>
+<p>Built-in features such as automatic summaries, ordinary imports, legitimate retries, accessibility tools and restoring your own purchases are allowed. Many recordings, a long file, frequent use or a low subscription price alone do not establish a violation.</p>
+<h4 id="fair-use">3.3 Protecting Access for Everyone</h4>
+<p>When a burst of requests threatens availability or security, we may briefly limit how many requests run at once, queue work or ask you to retry. We apply the same criteria across plans, limit the measure to what is necessary and lift it when the risk passes. These measures do not change your plan allowance or impose a daily cutoff. A request rejected before processing does not use transcription hours.</p>
+<p>We may review technical information such as request timing, error patterns and purchase status as described in our <a href="https://theverbi.com/privacy-policy/">Privacy Policy</a>. We check for app errors and duplicate attempts before deciding whether a rule was broken.</p>
+<h4 id="unusual-use">3.4 Patterns Inconsistent with Ordinary Human Use</h4>
+<p>We may investigate a pattern of requests that one person could not reasonably generate in the ordinary course of daily life using the App as intended. The following examples can prompt a review.</p>
+<ul>
+  <li>Repeatedly starting new recordings around the clock for several days at intervals too short for ordinary manual operation.</li>
+  <li>Starting many overlapping live sessions from different devices on one subscription in a way that suggests a shared processing service.</li>
+  <li>Submitting requests at machine-like intervals for prolonged periods, especially when attempts to evade security checks accompany them.</li>
+</ul>
+<p>We distinguish live sessions from imported files, scheduled or automatic App actions, accessibility tools, network retries and activity the plan permits. Imported files may total more than 24 hours in one day. Neither that total nor a high daily request count alone proves misuse.</p>
+<p>An unusual pattern prompts review. To impose a sanction we must verify a specific violation, such as unauthorized automation or resale under <a href="#prohibited">3.2</a>. Temporary measures for an immediate risk and your right to appeal are covered by <a href="#s7">section 7</a>.</p>
+<h3 id="s4">4. Intellectual Property Rights</h3>
+<ul>
+  <li>The App and all its content (design, code, logo, text) are protected by copyright</li>
+  <li>Audio recordings and transcripts you create belong to you</li>
+  <li>Verbi reserves all rights to the application</li>
+  <li>You may not copy, distribute or modify Verbi’s own protected materials without permission, except as allowed by law</li>
+</ul>
+<h3 id="s5">5. Service Warranties and Disclaimer</h3>
+<h4>5.1 Service Provided "As Is"</h4>
+<ul>
+  <li>The App is provided "as is" and "as available"</li>
+  <li>We do not guarantee uninterrupted or error-free operation</li>
+  <li>We do not guarantee 100% accuracy of transcriptions and AI summaries</li>
+  <li>The flashcards and quiz questions in study packs are also generated by AI from the transcript of your recording. They may contain errors or leave things out, and we do not guarantee their accuracy; before an exam or an important decision, you are advised to check them against the recording and your own notes</li>
+  <li>We do not guarantee uninterrupted operation of third-party services (such as our speech-to-text and AI providers)</li>
+</ul>
+<h4>5.2 Limitation of Liability</h4>
+<p>The exclusions and limits in sections 5 and 6 apply only to the extent permitted by law. They do not limit mandatory warranties, consumer remedies or any liability that the law does not allow us to exclude or limit.</p>
+<ul>
+  <li>We cannot be held responsible for data loss, business loss, or lost profits</li>
+  <li>We are not liable for indirect, incidental, or punitive damages</li>
+  <li>Maximum liability is limited to the amount you paid in the last 12 months</li>
+</ul>
+<h3 id="s6">6. Data Backup</h3>
+<p class="note"><strong>Important:</strong> Verbi has no cloud sync and keeps no copy of your recordings on our servers. Your recordings live on your device; you are advised to export or back up what you want to keep. We accept no responsibility for data loss.</p>
+<h3 id="s7">7. Service Changes and Termination</h3>
+<h4>7.1 Changes to the Service</h4>
+<p>We may update the App to fix errors, protect security, meet legal obligations or maintain compatibility with devices, operating systems and service providers. We will explain those updates and provide them at no extra charge. We can change prices and features for future offers. These changes do not reduce benefits you already bought. Sections <a href="#original-plans">2.12</a> and <a href="#s11">11</a> explain your choices.</p>
+<h4 id="restrictions">7.2 Restrictions and Suspension</h4>
+<p>If specific evidence points to a violation, we will check that it relates to the affected subscription or request. Where feasible, we will explain the issue and give you an opportunity to correct it before restricting access. We may temporarily limit the affected feature while we investigate an immediate security risk or ongoing disruption.</p>
+<p>If we verify a violation of the rules that applied at the time, we may warn you or restrict the affected feature in proportion to the harm. We may suspend or end access for serious or repeated violations when a narrower measure would be insufficient and the law allows it. We will review temporary restrictions and lift them when their grounds no longer apply.</p>
+<p>Restricting server features does not delete your local recordings. <strong>Access restrictions do not automatically stop store billing.</strong> You can <a href="#cancellation">turn off renewal</a>, <a href="#refunds">request a refund</a> or <a href="#review">ask for review</a> independently.</p>
+<h4 id="review">7.3 Notice and Appeal</h4>
+<p>We will explain the reason for an individual restriction, the features affected, its duration or review conditions and how to appeal. If immediate action is needed to prevent harm or the law prevents advance notice, we will provide that information as soon as we safely and lawfully can.</p>
+<p>For a human review, use Settings &gt; Contact Us or email <a href="mailto:theverbiapp@gmail.com">theverbiapp@gmail.com</a> even if you cannot open the App. Tell us when the problem occurred, which feature you used and which store handled your purchase. Please do not send passwords, payment card details, recordings or transcripts.</p>
+<p>We will check the available evidence and explain our decision. If a restriction was mistaken, we will promptly restore access, correct any usage charged in error and help you obtain any remedy you are entitled to for lost access. You can also use the options in <a href="#s9">section 9</a>.</p>
+<h3 id="s8">8. Privacy</h3>
+<p>Our <a href="https://theverbi.com/privacy-policy/">Privacy Policy</a> explains how we process personal data and how to exercise your rights.</p>
+<h3 id="s9">9. Dispute Resolution</h3>
+<ul>
+  <li>Any disputes arising from these terms are subject to the laws of your jurisdiction</li>
+  <li>You can contact us to try to resolve a problem informally. You can also go directly to a consumer authority, dispute resolution body or court available to you under applicable law.</li>
+  <li>If negotiation fails, disputes will be resolved through applicable legal channels</li>
+</ul>
+<h3 id="s10">10. General Provisions</h3>
+<ul>
+  <li>If any provision of these terms is held invalid, the remaining provisions remain in effect</li>
+  <li>Our failure to enforce any right does not constitute a waiver of that right</li>
+  <li>Your accepted offer and these terms apply together. A specific promise made at purchase takes priority over a conflicting general provision. Nothing here waives mandatory consumer rights.</li>
+</ul>
+<h3 id="s11">11. Changes to Terms</h3>
+<p>We may revise these terms to reflect changes in the law, address new security risks or explain changes to the service under section 7.1. We will update the date on this page. New users receive the version presented when they join.</p>
+<p>For existing users, we will give advance notice of significant changes in the App. We will explain what is changing, why, when it will apply and how you can keep your current terms, decline the change or end the agreement where those options apply. Where required, we will provide notice on a durable medium you can save and refer to later, and obtain your express agreement.</p>
+<p>Updated rules apply only from the effective date in the notice and after any required consent. Previous terms continue until then. Posting an update, using the App or renewing a subscription does not by itself authorize a reduction in paid benefits. New rules do not apply to past activity.</p>
+<p>If a change affects access or use, you keep all rights provided by applicable law, including any right to keep the unchanged service, end the agreement without charge or receive a refund.</p>
+<h3 id="s12">12. Contact and Support</h3>
+<p>For questions, complaints or appeals, choose either contact method.</p>
+<ul>
+  <li><strong>Support:</strong> In the app, Settings &gt; Contact Us</li>
+  <li><strong>Email:</strong> <a href="mailto:theverbiapp@gmail.com">theverbiapp@gmail.com</a></li>
+</ul>
+<h3 id="s13">13. Legal Information</h3>
+<p><strong>App Name:</strong> Verbi - Voice Recorder &amp; AI</p>
+<p><strong>Platform:</strong> iOS (iPhone, iPad) and Android</p>
+<p><strong>Version:</strong> 1.0+</p>
+<p><strong>Last Updated:</strong> December 18, 2026</p>
+<p class="thanks">Thank you for using Verbi!</p>
+  </div>
+</article>
+<article id="tr" lang="tr" aria-labelledby="tr-title">
+  <header class="doc-head">
+    <h2 id="tr-title">Kullanım Koşulları</h2>
+    <p class="dates">Son güncelleme 18 Aralık 2026</p>
+    <p class="notice"><strong>Mevcut kullanıcılar için önceki koşullar geçerliliğini koruyor.</strong> Bu güncelleme yalnızca yayımlandıktan sonra Verbi’yi ilk kez kullanmaya başlayanlar için geçerlidir. <a href="#previous-terms">29 Kasım 2026 tarihli önceki metni İngilizce okuyun</a>.</p>
+  </header>
+  <nav class="toc" aria-label="İçindekiler">
+    <p class="toc-title">İçindekiler</p>
+    <ol>
+      <li><a href="#tr-s1">1. Hizmetin kapsamı</a></li>
+      <li><a href="#tr-s2">2. Hesap ve abonelik</a></li>
+      <li><a href="#tr-s3">3. Kullanıcı sorumlulukları</a></li>
+      <li><a href="#tr-s4">4. Fikrî mülkiyet hakları</a></li>
+      <li><a href="#tr-s5">5. Hizmet garantileri ve sorumluluk</a></li>
+      <li><a href="#tr-s6">6. Veri yedekleme</a></li>
+      <li><a href="#tr-s7">7. Hizmet değişiklikleri ve erişimin sona ermesi</a></li>
+      <li><a href="#tr-s8">8. Gizlilik</a></li>
+      <li><a href="#tr-s9">9. Uyuşmazlıkların çözümü</a></li>
+      <li><a href="#tr-s10">10. Genel hükümler</a></li>
+      <li><a href="#tr-s11">11. Koşullardaki değişiklikler</a></li>
+      <li><a href="#tr-s12">12. İletişim ve destek</a></li>
+      <li><a href="#tr-s13">13. Yasal bilgiler</a></li>
+    </ol>
+  </nav>
+  <div class="doc">
+<p>Bu koşullar, Türkiye’de Mustafa Onur Ilgaz tarafından sunulan Verbi uygulamasını (“Uygulama”) kapsar. Satın alma sırasında kabul ettiğiniz koşullar ve yaşadığınız yerdeki tüketici hakları da sizi korur.</p>
+<p class="note"><strong>Neler değişti?</strong> <a href="#tr-original-plans">Hangi plana sahip olduğunuzu</a>, <a href="#tr-fair-use">hizmeti nasıl koruduğumuzu</a>, <a href="#tr-unusual-use">olağan dışı kullanımları ne zaman incelediğimizi</a> ve <a href="#tr-review">kısıtlamalara nasıl itiraz edebileceğinizi</a> açıklıyoruz. Bu güncelleme fiyatınızı değiştirmez ve günlük kota getirmez. Değişikliklerin ne zaman uygulanacağını <a href="#tr-s11">11. bölümde</a> bulabilirsiniz.</p>
+<h3 id="tr-s1">1. Hizmetin kapsamı</h3>
+<p>Verbi, iOS ve Android cihazlarda ses kaydetmenizi, konuşmaları yazıya çevirmenizi ve yapay zekâyla özet oluşturmanızı sağlar. Başlıca özellikler şunlardır.</p>
+<ul>
+  <li>Ses kaydı</li>
+  <li>Konuşmayı otomatik olarak yazıya çevirme</li>
+  <li>Yapay zekâ ile özet oluşturma</li>
+  <li>Kayıt geçmişini yönetme</li>
+</ul>
+<h3 id="tr-s2">2. Hesap ve abonelik</h3>
+<h4>2.1 Ücretsiz plan</h4>
+<ul>
+  <li>Uygulamada gösterilen aylık ücretsiz kayıt ve yazıya çevirme dakikaları. Kullanılmayan dakikalar sonraki aya devretmez.</li>
+  <li>15 günlük kayıt geçmişi</li>
+  <li>Temel yazıya çevirme özellikleri</li>
+</ul>
+<h4>2.2 Pro ve MAX abonelikleri</h4>
+<ul>
+  <li><a href="#tr-plan-hours">2.5’te</a> açıklanan yazıya çevirme süreleri. Saat sınırı olmayan eski abonelikler <a href="#tr-original-plans">2.12</a> kapsamındadır.</li>
+  <li>Otomatik olarak silinmeyen kayıt geçmişi</li>
+  <li>Yapay zekâ ile otomatik özet oluşturma</li>
+  <li>Konuşmacı ayrımı, çeviri, yapay zekâ ile sohbet, dışa aktarma ve sunulduğu yerlerde çalışma paketleri (bilgi kartları ve testler)</li>
+  <li>Öncelikli destek</li>
+</ul>
+<h4 id="tr-renewal">2.3 Ödeme ve yenileme</h4>
+<p>Abonelikleri ve ek saatleri Apple App Store veya Google Play üzerinden satın alırsınız. Onaylamadan önce planı, fiyatı, fatura dönemini, varsa başlangıç indirimini ve yenileme fiyatını kontrol edin. Mağazanız ödemeyi alır ve bir sonraki fatura tarihini gösterir. Otomatik yenilemeyi kapatana veya aboneliğiniz sona erene kadar abonelik yenilenir.</p>
+<h4 id="tr-cancellation">2.4 İptal ve iade</h4>
+<p><a href="https://support.apple.com/tr-tr/118428">Apple aboneliklerinden</a> veya <a href="https://support.google.com/googleplay/answer/7018481?hl=tr">Google Play aboneliklerinden</a> otomatik yenilemeyi istediğiniz zaman kapatabilirsiniz. Bir sonraki ödemenin alınmasını önlemek için yenilemeden en az 24 saat önce iptal edin. Mağazada son tarihi ve iptal onayını kontrol edin. Uygulamayı silmek aboneliği iptal etmez.</p>
+<p>Yenilemeyi kapattığınızda, ödediğiniz dönem sonuna kadar planınız etkin kalır. Mağaza ücreti iade ederse veya satın alma hakkını geri alırsa erişiminiz daha erken sona erebilir. Bu süre boyunca <a href="#tr-s7">7. bölüm</a> geçerlidir. İadeler için <a href="#tr-refunds">2.10’a</a> bakın.</p>
+<h4 id="tr-plan-hours">2.5 Planlar ve saatler</h4>
+<p>Aşağıdaki süreler saat kotalı planlar için geçerlidir. Ödeme ve kullanım dönemleri farklı olabilir.</p>
+<ul>
+  <li>Haftalık Pro planında haftada 5 saat</li>
+  <li>Aylık ve yıllık Pro planlarında ayda 20 saat</li>
+  <li>Haftalık MAX planında haftada 10 saat</li>
+  <li>Aylık ve yıllık MAX planlarında ayda 40 saat</li>
+</ul>
+<p>Planın sunduğu saatleri satın almadan önce Uygulamada görürsünüz. İleride günlük sınır içeren bir teklif sunarsak hangi işlemlerin sayılacağını, sınırı, ne zaman sıfırlanacağını ve sınıra ulaştığınızda ne olacağını siz kabul etmeden önce açıklarız. Yeni teklif mevcut satın alımınızı değiştirmez.</p>
+<p>Sunucumuz yazıya çevirmek üzere gönderdiğiniz kayıtların, içe aktardığınız veya paylaştığınız dosyaların ve YouTube bağlantılarındaki seslerin süresini ölçer. Canlı önizleme, özet, sohbet ve çeviri bu saatleri tüketmez. Yazıya çevirme başarısız olursa düşülen süre geri eklenir. Kalan saatlerinizi ve dönem bitişini Uygulamada görebilirsiniz.</p>
+<h4>2.6 Saat kotalı planlarda kullanım dönemleri</h4>
+<ul>
+  <li>Haftalık planlarda saatler her abonelik haftasında yenilenir.</li>
+  <li>Aylık planlarda saatler her abonelik ayında yenilenir.</li>
+  <li>Yıllık planlarda ödeme yılda bir kez alınır. Saatler, satın aldığınız günden başlayarak her ay yenilenir.</li>
+  <li>Kullanılmayan plan saatleri bir sonraki döneme devretmez.</li>
+</ul>
+<h4>2.7 Ek saatler</h4>
+<ul>
+  <li>Ek saatler tek seferlik 5 veya 15 saatlik paketlerdir. Abonelik oluşturmaz ve yenilenmez.</li>
+  <li>Etkin, saat kotalı Pro ve MAX planlarında satılır. 2.12 kapsamındaki eski planlarda satılmaz.</li>
+  <li>Ek saatlerin son kullanma tarihi yoktur.</li>
+  <li>Önce içinde bulunduğunuz dönemin plan saatleri kullanılır.</li>
+  <li>Aboneliğiniz sona erdikten sonra da ek saatlerinizi kullanabilirsiniz. Ücretsiz plandaysanız önce ücretsiz dakikalarınız tükenir.</li>
+  <li>Ek saatler satın alımı yapan mağaza hesabına aittir ve başkasına devredilemez.</li>
+</ul>
+<h4>2.8 Saatleriniz bittiğinde</h4>
+<p>Plan saatlerinizin bitmesi cihazdaki kaydı durdurmaz veya mevcut kayıtları silmez. Kalan süreniz bir kaydı yazıya çevirmeye yetmezse işlem bekler. Ek saat alabilir, MAX planına geçebilir veya yeni dönemi bekleyebilirsiniz. Saatler azaldığında Uygulama kaydın yalnızca kalan sürenize sığan bölümünü yazıya çevirmeyi önerebilir. Ücretsiz planın kendi dakikaları bu bölümden etkilenmez.</p>
+<h4>2.9 Satın alımları geri yükleme ve cihaz değişikliği</h4>
+<p>Aboneliğiniz etkinken satın alımlarınızı yeni cihazınıza geri yüklerseniz kalan ek saatleriniz yeni uygulama kullanıcı kimliğinize aktarılır. Bu işlem birkaç dakika sürebilir. İçinde bulunduğunuz dönemde kullandığınız plan saatleri aynı dönemde kalır ve aktarılmaz.</p>
+<h4 id="tr-refunds">2.10 Para iadeleri</h4>
+<p>İade için <a href="https://support.apple.com/tr-tr/118223">Apple</a> veya <a href="https://support.google.com/googleplay/answer/2479637?hl=tr">Google Play</a> adımlarını izleyin. Ödeme veya erişim kaybı konusunda <a href="#tr-s12">bize de ulaşabilirsiniz</a>. Yenilemeyi kapatmak kullanılmayan süre için otomatik iade sağlamaz. Mevzuatın tanıdığı iade ve bedel indirimi dahil tüm haklarınız saklıdır.</p>
+<p>Mağaza ek saat paketinin ücretini iade ederse paketin saatleri bakiyenizden düşülür. Bu saatlerin bir kısmını kullandıysanız bakiyeniz en fazla sıfıra kadar düşer.</p>
+<h4>2.11 Verilerinizi silme</h4>
+<p>Gizlilik Politikamız uyarınca verilerinizin silinmesini isterseniz kullanım sayacınızı ve elimizdeki ek saat bakiyenizi de sileriz. Silinen saatler geri yüklenemez veya yeniden tanımlanamaz. Uygulamayı silmek bu verileri silmez. Satın alma kayıtlarınız Apple veya Google’da kalır.</p>
+<h4 id="tr-original-plans">2.12 Saat sınırı olmayan eski abonelikler</h4>
+<p>Saat kotalı planlar sunulmadan önce haftalık, aylık veya yıllık Verbi Pro aboneliği aldıysanız aboneliğiniz etkin kaldığı sürece fiyatınızı ve saat sınırı olmadan kullanım hakkınızı korursunuz. İki plan türünün birlikte sunulduğu dönemde saat sınırı olmadan satılan eski ürünler de bu kapsamdadır. Planınızı belirlerken mağazanın satın alma kaydını ve kabul ettiğiniz teklifi esas alırız. Tek başına fiyat veya satın alma tarihi belirleyici değildir.</p>
+<p>Satın alırken sınırsız sunulan özellikleri, teklifinizde varsa sınırsız özet hakkı dahil, koruruz. Bu güncelleme söz konusu özelliklere günlük saat veya işlem sınırı getirmez. <a href="#tr-fair-use">Hizmeti koruma tedbirleri</a> herkese aynı ölçütlerle uygulanır.</p>
+<p>Aynı aboneliğin yenilenmesi veya etkin satın alımın geri yüklenmesi bu koşulları korur. Yenilemeyi kapatmak haklarınızı erken sona erdirmez. Mağaza aboneliğin sona erdiğini doğruladığında, başka bir etkin hakkınız bulunmuyorsa ücretsiz plana geçersiniz. Daha sonra yeniden abone olursanız o sırada kabul ettiğiniz teklif geçerlidir. Mağazanın ödeme için ek süre tanıyarak aynı aboneliği devam ettirmesi yeni bir satın alma sayılmaz.</p>
+<p>Size saat kotalı bir plana geçiş önerirsek kararınızdan önce fiyatı, saatleri, kotanın yenilenme takvimini, geçiş tarihini ve vazgeçeceğiniz hakları açıklarız. Yalnızca açıkça seçerseniz geçiş yaparız. Teklifi reddetmek, Uygulamayı kullanmaya devam etmek veya aynı aboneliği yenilemek planınızı değiştirmez.</p>
+<h4>2.13 Süreli teklifler ve geri dönen abonelere yönelik indirimler</h4>
+<p>Uygulama, Pro veya MAX için iki durumda daha düşük fiyat gösterebilir. Süreli teklif ilk kez gösterildiği andan itibaren 15 dakika geçerlidir. Eski abonelere sunulan indirim yaklaşık %20’dir. Kesin oranı abone olmadan önce Uygulamada görürsünüz. Her iki indirim de yalnızca haftalık planın ilk haftası veya aylık planın ilk ayı için geçerlidir. Yıllık planlar kapsam dışındadır. Süreli teklif cihaz başına bir kez gösterilir. Yalnızca daha önce ücretli aboneliği olmayan kişiler, Apple Kimliği veya Google hesabı başına bir kez yararlanabilir. Eski abone indirimi de bir kez kullanılabilir. Her teklif için tek kullanım hakkı Pro ve MAX arasında ortaktır. İlk dönemin ardından iptal edene kadar aboneliğiniz satın almadan önce gösterilen normal fiyattan otomatik yenilenir. Apple App Store veya Google Play, ülkenizde geçerli vergilerle birlikte yerel para biriminiz üzerinden ödeme alır. Tekliflerin size sunulup sunulmadığını ve geçerlilik sürelerini Uygulamada görürsünüz. Teklifler değişebilir veya geri çekilebilir. İptal için 2.3 ve 2.4’te açıklandığı gibi dönem bitiminden en az 24 saat önce App Store veya Google Play abonelik ayarlarını kullanın.</p>
+<h3 id="tr-s3">3. Kullanıcı sorumlulukları</h3>
+<h4>3.1 Hukuka uygun kullanım</h4>
+<p>Uygulamayı kullanırken şu yükümlülükleri kabul edersiniz.</p>
+<ul>
+  <li>Bulunduğunuz yerdeki mevzuata uyun.</li>
+  <li>Başka kişilerin izni olmadan gizli kayıt yapmayın.</li>
+  <li>Başkalarının telif, mahremiyet ve diğer haklarını ihlal etmeyin.</li>
+  <li>Uygulamayı yasa dışı veya yetkiniz dışındaki amaçlarla kullanmayın.</li>
+</ul>
+<p class="note"><strong>Kayıttan önce</strong> bulunduğunuz yerdeki kuralları kontrol edin ve gerekli izinleri alın. Pek çok ülkede ve bölgede izinsiz ses kaydı hukuka aykırıdır.</p>
+<h4 id="tr-prohibited">3.2 Yasak kullanımlar</h4>
+<p>Verbi’yi kendi öğrenim, iş ve kişisel çalışmalarınız için kullanabilirsiniz. Paylaşma hakkınız olan kayıt ve sonuçları paylaşabilirsiniz. Aşağıdaki kurallar eski abonelikler dahil tüm planlarda geçerlidir.</p>
+<ul>
+  <li>Erişiminizi yeniden satmayın, birbirinden bağımsız kullanıcılar için ortak abonelik havuzu kurmayın, erişim bilgilerinizi kiralamayın veya Uygulama üzerinden başkalarına yazıya çevirme hizmeti sunmayın. Mağaza planınızın açıkça izin verdiği paylaşımlar bu kapsamın dışındadır.</li>
+  <li>Yetkisiz istemcilerle veya doğrudan istek göndererek sunucularımıza erişmeyin. Sunduğumuz veya izin verdiğimiz işlevlerin dışında bot ya da betik kullanarak otomatik işlem başlatmayın.</li>
+  <li>Kimlik doğrulamayı, güvenlik kontrollerini veya planınıza uygulanan sınırları aşmayın. Aynı haktan iki kez yararlanmak için istekleri yeniden göndermek, sahte satın alma bilgisi sunmak ve bir kısıtlamayı atlatmak için tekrar tekrar kurulum yapmak buna dahildir.</li>
+  <li>Hizmeti kasıtlı olarak aşırı yüklemeyin, başkalarının erişimini engellemeyin, yetkisiz erişim sağlamayın, istenmeyen mesaj veya zararlı yazılım dağıtmayın ve Uygulamayı zarar vermek için kullanmayın.</li>
+  <li>Kanunun izin verdiği durumlar dışında tersine mühendislik yapmayın, Uygulamayı kaynak koda dönüştürmeyin veya kaynak kodunu çıkarmayın.</li>
+</ul>
+<p>Otomatik özet gibi yerleşik özellikleri ve erişilebilirlik araçlarını kullanabilir, dosya içe aktarabilir, başarısız işlemleri yeniden deneyebilir ve kendi satın alımlarınızı geri yükleyebilirsiniz. Kayıt sayısının fazla olması, uzun bir dosya, sık kullanım veya düşük abonelik fiyatı tek başına ihlal kanıtı sayılmaz.</p>
+<h4 id="tr-fair-use">3.3 Hizmete erişimin korunması</h4>
+<p>Ani istek yoğunluğu hizmetin erişilebilirliğini veya güvenliğini tehdit ettiğinde eşzamanlı işlem sayısını kısa süreliğine sınırlayabilir, işlemleri sıraya alabilir veya yeniden denemenizi isteyebiliriz. Her planda aynı ölçütleri uygularız. Tedbirleri gerekli olanla sınırlar, risk geçince kaldırırız. Bu tedbirler planınızdaki süreyi değiştirmez ve günlük kota getirmez. İşlem başlamadan reddedilen istekler yazıya çevirme sürenizi tüketmez.</p>
+<p><a href="https://theverbi.com/privacy-policy/#tr">Gizlilik Politikamızda</a> açıklandığı şekilde istek zamanları, hata örüntüleri ve satın alma durumu gibi teknik bilgileri inceleyebiliriz. İhlal kararı vermeden önce uygulama hatalarını ve yinelenen denemeleri kontrol ederiz.</p>
+<h4 id="tr-unusual-use">3.4 Olağan hayatın akışına aykırı kullanımlar</h4>
+<p>Bir kişinin Uygulamayı olağan biçimde kullanarak gerçekleştirmesi makul görünmeyen işlem dizilerini inceleyebiliriz. Aşağıdaki durumlar inceleme başlatılmasına yol açabilir.</p>
+<ul>
+  <li>Günler boyunca gece gündüz, bir insanın elle başlatamayacağı kadar kısa aralıklarla yeni kayıtlar başlatılması.</li>
+  <li>Tek abonelik üzerinden farklı cihazlarda, ortak bir işlem hizmeti sunulduğunu düşündürecek kadar çok sayıda eşzamanlı canlı oturum açılması.</li>
+  <li>Özellikle güvenlik kontrollerini aşma girişimleriyle birlikte, uzun süre boyunca otomasyona işaret eden sabit aralıklarla istek gönderilmesi.</li>
+</ul>
+<p>Canlı oturumları içe aktarılan dosyalardan ayırırız. Uygulamanın zamanlanmış veya otomatik işlemlerini, erişilebilirlik araçlarını, ağ kaynaklı tekrarları ve planın izin verdiği kullanımları hesaba katarız. Bir günde içe aktarılan dosyaların toplam süresi 24 saati aşabilir. Bu süre veya günlük istek sayısının yüksekliği tek başına kötüye kullanımı kanıtlamaz.</p>
+<p>Olağan dışı kullanım inceleme gerekçesidir. Yaptırım için <a href="#tr-prohibited">3.2’deki</a> yetkisiz otomasyon veya erişimin yeniden satışı gibi somut bir ihlali doğrulamamız gerekir. Acil risklerde alınabilecek geçici tedbirleri ve itiraz hakkınızı <a href="#tr-s7">7. bölümde</a> açıklıyoruz.</p>
+<h3 id="tr-s4">4. Fikrî mülkiyet hakları</h3>
+<ul>
+  <li>Uygulama ve tasarım, kod, logo ve metinler dahil tüm içeriği telif hakkıyla korunur.</li>
+  <li>Oluşturduğunuz ses kayıtları ve bunların yazıya çevrilmiş hâlleri size aittir.</li>
+  <li>Verbi, Uygulama üzerindeki tüm haklarını saklı tutar.</li>
+  <li>Yasaların izin verdiği durumlar dışında Verbi’nin koruma altındaki içeriklerini izinsiz kopyalayamaz, dağıtamaz veya değiştiremezsiniz.</li>
+</ul>
+<h3 id="tr-s5">5. Hizmet garantileri ve sorumluluk</h3>
+<h4>5.1 Hizmetin mevcut hâliyle sunulması</h4>
+<ul>
+  <li>Uygulama mevcut hâliyle ve erişilebilir olduğu ölçüde sunulur.</li>
+  <li>Kesintisiz veya hatasız çalışmayı garanti edemeyiz.</li>
+  <li>Yazıya çevrilen metinlerin ve yapay zekâ özetlerinin tamamen doğru olacağını garanti edemeyiz.</li>
+  <li>Çalışma paketlerindeki bilgi kartlarını ve test sorularını da yapay zekâ, kaydınızın metninden oluşturur. Hata veya eksikler olabilir. Sınavdan veya önemli bir karardan önce bunları asıl kaydınız ve notlarınızla karşılaştırın.</li>
+  <li>Konuşmayı yazıya çevirme ve yapay zekâ sağlayıcıları gibi üçüncü taraf hizmetlerinin kesintisiz çalışmasını garanti edemeyiz.</li>
+</ul>
+<h4>5.2 Sorumluluğun sınırları</h4>
+<p>5. ve 6. bölümlerdeki istisna ve sınırlar yalnızca hukukun izin verdiği ölçüde geçerlidir. Yasal güvenceler, tüketicinin başvuru hakları ve kanunen kaldırılamayan veya sınırlandırılamayan sorumluluklar saklıdır.</p>
+<ul>
+  <li>Veri, iş veya kâr kaybından sorumlu tutulamayız.</li>
+  <li>Dolaylı, arızi veya cezalandırıcı tazminatlardan sorumlu değiliz.</li>
+  <li>Azami sorumluluk son 12 ayda ödediğiniz tutarla sınırlıdır.</li>
+</ul>
+<h3 id="tr-s6">6. Veri yedekleme</h3>
+<p class="note"><strong>Kayıtlarınız cihazınızda saklanır.</strong> Verbi’de bulut eşzamanlaması yoktur. Sunucularımızda kayıtlarınızın bir kopyasını tutmayız. Saklamak istediğiniz kayıtları dışa aktarın veya yedekleyin. Veri kaybından sorumluluk kabul etmeyiz.</p>
+<h3 id="tr-s7">7. Hizmet değişiklikleri ve erişimin sona ermesi</h3>
+<h4>7.1 Hizmette yapılan değişiklikler</h4>
+<p>Hataları gidermek, güvenliği sağlamak, yasal yükümlülükleri yerine getirmek veya cihazlar, işletim sistemleri ve hizmet sağlayıcılarıyla uyumu korumak için Uygulamayı güncelleyebiliriz. Bu güncellemeleri açıklar ve ek ücret almadan sunarız. Gelecekte sunacağımız tekliflerin fiyat ve özelliklerini değiştirebiliriz. Bu değişiklikler satın aldığınız hakları azaltmaz. Seçeneklerinizi <a href="#tr-original-plans">2.12</a> ve <a href="#tr-s11">11. bölümde</a> açıklıyoruz.</p>
+<h4 id="tr-restrictions">7.2 Kısıtlama ve askıya alma</h4>
+<p>Bir ihlale işaret eden somut bulguların ilgili abonelik veya istekle bağlantısını kontrol ederiz. Mümkün olduğunda erişimi kısıtlamadan önce sorunu açıklar ve size düzeltme fırsatı veririz. Acil bir güvenlik riskini veya devam eden bir hizmet aksamasını araştırırken ilgili özelliği geçici olarak sınırlayabiliriz.</p>
+<p>Olay tarihinde geçerli kuralların ihlal edildiğini doğrularsak uyarıda bulunabilir veya ilgili özelliği zararla orantılı biçimde kısıtlayabiliriz. Ağır ya da tekrarlanan ihlallerde, daha dar bir önlem yetersiz kalacaksa ve hukuk izin veriyorsa erişimi askıya alabilir veya sona erdirebiliriz. Geçici kısıtlamaları gözden geçirir ve gerekçeleri ortadan kalkınca kaldırırız.</p>
+<p>Sunucu özelliklerinin kısıtlanması cihazınızdaki kayıtları silmez. <strong>Erişim kısıtlamaları mağaza tahsilatlarını otomatik olarak durdurmaz.</strong> Birbirinden bağımsız olarak <a href="#tr-cancellation">yenilemeyi kapatabilir</a>, <a href="#tr-refunds">iade isteyebilir</a> veya <a href="#tr-review">itiraz edebilirsiniz</a>.</p>
+<h4 id="tr-review">7.3 Bildirim ve itiraz</h4>
+<p>Bireysel bir kısıtlamanın nedenini, etkilenen özellikleri, süresini veya gözden geçirme koşullarını ve nasıl itiraz edilebileceğini açıklarız. Zararı önlemek için hemen harekete geçmek gerekirse veya hukuk önceden bildirim yapmamızı engellerse güvenli ve hukuka uygun biçimde mümkün olan en kısa sürede bilgi veririz.</p>
+<p>Kararı bir kişinin incelemesini istemek için Ayarlar &gt; Bize Ulaşın seçeneğini kullanın. Uygulamayı açamasanız bile <a href="mailto:theverbiapp@gmail.com">theverbiapp@gmail.com</a> adresine yazabilirsiniz. Sorunun ne zaman oluştuğunu, kullandığınız özelliği ve satın aldığınız mağazayı belirtin. Lütfen parola, kart bilgisi, ses kaydı veya kayıt metni göndermeyin.</p>
+<p>Eldeki bulguları inceleyip kararımızı açıklarız. Kısıtlama hatalıysa erişiminizi gecikmeden geri verir, yanlış düşülen süreleri düzeltir ve erişim kaybından doğan yasal haklarınızı kullanmanıza yardımcı oluruz. <a href="#tr-s9">9. bölümdeki</a> başvuru yolları da açıktır.</p>
+<h3 id="tr-s8">8. Gizlilik</h3>
+<p><a href="https://theverbi.com/privacy-policy/#tr">Gizlilik Politikamız</a> kişisel verileri nasıl işlediğimizi ve haklarınızı nasıl kullanabileceğinizi açıklar.</p>
+<h3 id="tr-s9">9. Uyuşmazlıkların çözümü</h3>
+<ul>
+  <li>Bu koşullardan doğan uyuşmazlıklarda bulunduğunuz yerdeki mevzuat geçerlidir.</li>
+  <li>Dostane çözüm için bize ulaşabilirsiniz. Mevzuatın size tanıdığı yetkili tüketici mercilerine, uyuşmazlık çözüm kuruluşlarına veya mahkemelere de doğrudan başvurabilirsiniz.</li>
+  <li>Görüşmeler sonuç vermezse uyuşmazlıklar yetkili yasal mercilerde çözülür.</li>
+</ul>
+<h3 id="tr-s10">10. Genel hükümler</h3>
+<ul>
+  <li>Herhangi bir hüküm geçersiz sayılırsa kalan hükümler geçerliliğini korur.</li>
+  <li>Bir hakkı kullanmamamız o haktan vazgeçtiğimiz anlamına gelmez.</li>
+  <li>Kabul ettiğiniz teklif ve bu koşullar birlikte uygulanır. Satın alma sırasında verilen özel bir taahhüt, çelişen genel hükme göre önceliklidir. Emredici tüketici haklarınız saklıdır.</li>
+</ul>
+<h3 id="tr-s11">11. Koşullardaki değişiklikler</h3>
+<p>Mevzuat değişikliklerini yansıtmak, yeni güvenlik risklerini ele almak veya 7.1 kapsamındaki hizmet değişikliklerini açıklamak için bu koşulları güncelleyebiliriz. Bu sayfadaki tarihi güncelleriz. Yeni kullanıcılara katıldıkları sırada geçerli metni sunarız.</p>
+<p>Önemli değişiklikleri mevcut kullanıcılara Uygulama üzerinden önceden bildiririz. Neyin, neden ve ne zaman değişeceğini açıklarız. Geçerli olduğu durumlarda mevcut koşullarınızı nasıl koruyabileceğinizi, değişikliği nasıl reddedebileceğinizi veya sözleşmeyi nasıl sona erdirebileceğinizi belirtiriz. Gerektiğinde bildirimi saklayabileceğiniz ve daha sonra erişebileceğiniz kalıcı bir veri saklayıcısıyla sunar, açık onayınızı alırız.</p>
+<p>Yeni kurallar bildirimde belirtilen yürürlük tarihinden itibaren ve gerekli onaylar alındıktan sonra uygulanır. O zamana kadar önceki koşullar geçerlidir. Güncellemenin yayımlanması, Uygulamayı kullanmaya devam etmeniz veya aboneliğin yenilenmesi tek başına ücretini ödediğiniz hakları azaltma yetkisi vermez. Yeni kurallar geçmiş işlemlere uygulanmaz.</p>
+<p>Bir değişiklik erişimi veya kullanımı etkilerse hizmeti mevcut hâliyle sürdürme, sözleşmeyi bedelsiz sona erdirme veya iade alma dahil mevzuatın tanıdığı haklarınız saklıdır.</p>
+<h3 id="tr-s12">12. İletişim ve destek</h3>
+<p>Soru, şikâyet ve itirazlarınız için iki kanaldan birini seçebilirsiniz.</p>
+<ul>
+  <li>Uygulamada Ayarlar &gt; Bize Ulaşın</li>
+  <li><a href="mailto:theverbiapp@gmail.com">theverbiapp@gmail.com</a></li>
+</ul>
+<h3 id="tr-s13">13. Yasal bilgiler</h3>
+<p>Uygulamanın adı Verbi - Voice Recorder &amp; AI</p>
+<p>iOS (iPhone, iPad) ve Android</p>
+<p>Sürüm 1.0 ve üzeri</p>
+<p>Son güncelleme 18 Aralık 2026</p>
+<p class="thanks">Verbi’yi kullandığınız için teşekkür ederiz.</p>
+  </div>
+</article>
+<details class="history">
+  <summary>Previous terms · November 29, 2026<span lang="tr">Önceki koşullar · 29 Kasım 2026 (İngilizce)</span></summary>
+  <h2 id="previous-terms" tabindex="-1">Terms of Service · November 29, 2026</h2>
+  <div class="doc" lang="en">
+<p>By using the Verbi application ("App"), you agree to the following terms of service. Please read these terms carefully.</p>
+<h3 id="prior-s1">1. Service Description</h3>
+<p>Verbi is an iOS and Android application that provides voice recording, transcription, and AI-powered summary generation services. The App includes the following features:</p>
+<ul>
+  <li>Voice recording</li>
+  <li>Automatic transcription (speech-to-text)</li>
+  <li>AI-powered summary generation</li>
+  <li>Recording history management</li>
+</ul>
+<h3 id="prior-s2">2. Account and Subscription</h3>
 <h4>2.1 Free Tier</h4>
 <ul>
   <li>A monthly allowance of free recording and transcription minutes, shown in the app; unused minutes do not roll over</li>
@@ -227,7 +611,7 @@ article + article { margin-top: clamp(72px, 10vw, 128px); padding-top: clamp(40p
 <p>If you subscribed to a Verbi Pro weekly, monthly, or yearly plan before the hour-based plans were introduced, you keep your price and your use without an hour limit for as long as that subscription stays active. If it ends, you are on the free plan, and the plans in this section apply if you subscribe again.</p>
 <h4>2.13 Time-Limited and Returning-Subscriber Discounts</h4>
 <p>The App may show a lower price on a Pro or MAX subscription in two cases: a time-limited offer, which lasts 15 minutes from when it first appears, and a discount of about 20% for former subscribers (the exact percentage is shown in the App before you subscribe). Both apply to the first period only (the first week of a weekly plan or the first month of a monthly plan) and only to weekly and monthly plans of Pro or MAX; yearly plans are not included. The time-limited offer is shown once per device, and can be used once per Apple ID or Google account, only by someone who has never had a paid subscription; the former-subscriber discount can be used once. For each offer, one use applies to Pro and MAX together. After the first period, the subscription renews automatically at the regular price shown before you subscribe, until you cancel. The Apple App Store or Google Play charges you, in your local currency, with any taxes that apply in your country. Whether an offer is available to you, and for how long, is as shown in the App; offers may change or be withdrawn. You cancel as described in 2.3 and 2.4, in your App Store or Google Play subscription settings, at least 24 hours before the end of the current period.</p>
-<h3 id="s3">3. User Responsibilities</h3>
+<h3 id="prior-s3">3. User Responsibilities</h3>
 <h4>3.1 Legal Use</h4>
 <p>By using the App, you agree to:</p>
 <ul>
@@ -246,14 +630,14 @@ article + article { margin-top: clamp(72px, 10vw, 128px); padding-top: clamp(40p
   <li>Gaining unauthorized access to others' accounts</li>
   <li>Accessing the service using automated systems or bots</li>
 </ul>
-<h3 id="s4">4. Intellectual Property Rights</h3>
+<h3 id="prior-s4">4. Intellectual Property Rights</h3>
 <ul>
   <li>The App and all its content (design, code, logo, text) are protected by copyright</li>
   <li>Audio recordings and transcripts you create belong to you</li>
   <li>Verbi reserves all rights to the application</li>
   <li>You may not copy, distribute, or modify app content without permission</li>
 </ul>
-<h3 id="s5">5. Service Warranties and Disclaimer</h3>
+<h3 id="prior-s5">5. Service Warranties and Disclaimer</h3>
 <h4>5.1 Service Provided "As Is"</h4>
 <ul>
   <li>The App is provided "as is" and "as available"</li>
@@ -269,9 +653,9 @@ article + article { margin-top: clamp(72px, 10vw, 128px); padding-top: clamp(40p
   <li>We are not liable for indirect, incidental, or punitive damages</li>
   <li>Maximum liability is limited to the amount you paid in the last 12 months</li>
 </ul>
-<h3 id="s6">6. Data Backup</h3>
+<h3 id="prior-s6">6. Data Backup</h3>
 <p class="note"><strong>Important:</strong> Verbi has no cloud sync and keeps no copy of your recordings on our servers. Your recordings live on your device; you are advised to export or back up what you want to keep. We accept no responsibility for data loss.</p>
-<h3 id="s7">7. Service Changes and Termination</h3>
+<h3 id="prior-s7">7. Service Changes and Termination</h3>
 <h4>7.1 Service Modifications</h4>
 <ul>
   <li>We reserve the right to modify the App without prior notice</li>
@@ -284,41 +668,42 @@ article + article { margin-top: clamp(72px, 10vw, 128px); padding-top: clamp(40p
   <li>We may suspend or end your access if you violate these terms</li>
   <li>If your access ends, your access to premium features ends immediately</li>
 </ul>
-<h3 id="s8">8. Privacy</h3>
+<h3 id="prior-s8">8. Privacy</h3>
 <p>The processing of your personal data is governed by our <a href="https://theverbi.com/privacy-policy/">Privacy Policy</a>. By using the App, you also accept our Privacy Policy.</p>
-<h3 id="s9">9. Dispute Resolution</h3>
+<h3 id="prior-s9">9. Dispute Resolution</h3>
 <ul>
   <li>Any disputes arising from these terms are subject to the laws of your jurisdiction</li>
   <li>You agree to first attempt to resolve disputes through friendly negotiation</li>
   <li>If negotiation fails, disputes will be resolved through applicable legal channels</li>
 </ul>
-<h3 id="s10">10. General Provisions</h3>
+<h3 id="prior-s10">10. General Provisions</h3>
 <ul>
   <li>If any provision of these terms is held invalid, the remaining provisions remain in effect</li>
   <li>Our failure to enforce any right does not constitute a waiver of that right</li>
   <li>These terms constitute the entire agreement between you and Verbi</li>
 </ul>
-<h3 id="s11">11. Changes to Terms</h3>
+<h3 id="prior-s11">11. Changes to Terms</h3>
 <p>We may update these Terms of Service from time to time. When significant changes are made:</p>
 <ul>
   <li>An in-app notification will be sent</li>
   <li>The "Last Updated" date will be changed</li>
   <li>Your continued use of the App after changes constitutes acceptance of the new terms</li>
 </ul>
-<h3 id="s12">12. Contact and Support</h3>
+<h3 id="prior-s12">12. Contact and Support</h3>
 <p>For questions, complaints, or support requests:</p>
 <ul>
   <li><strong>Support:</strong> In the app, Settings &gt; Contact Us</li>
   <li><strong>Email:</strong> theverbiapp@gmail.com</li>
 </ul>
-<h3 id="s13">13. Legal Information</h3>
+<h3 id="prior-s13">13. Legal Information</h3>
 <p><strong>App Name:</strong> Verbi - Voice Recorder &amp; AI</p>
 <p><strong>Platform:</strong> iOS (iPhone, iPad) and Android</p>
 <p><strong>Version:</strong> 1.0+</p>
 <p><strong>Last Updated:</strong> November 29, 2026</p>
 <p class="thanks">Thank you for using Verbi!</p>
   </div>
-</article>
+  <p><a href="#en">Current text for new users</a> · <a href="#tr" lang="tr">Yeni kullanıcılar için Türkçe metin</a></p>
+</details>
 </main>
 <footer class="foot">
   <div class="wrap foot-inner">
@@ -326,6 +711,7 @@ article + article { margin-top: clamp(72px, 10vw, 128px); padding-top: clamp(40p
     <nav aria-label="Legal and contact">
       <a href="https://theverbi.com/">theverbi.com</a>
       <a href="https://theverbi.com/privacy-policy/">Privacy Policy</a>
+      <a href="#tr" lang="tr">Türkçe</a>
       <span>Contact: <a href="mailto:theverbiapp@gmail.com">theverbiapp@gmail.com</a></span>
     </nav>
   </div>
